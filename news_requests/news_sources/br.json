@@ -1,0 +1,27 @@
+{
+  "technology": [
+    "tecnoblog.net",
+    "canaltech.com.br",
+    "olhardigital.com.br"
+  ],
+  "science": [
+    "jornal.usp.br",
+    "agencia.fapesp.br",
+    "inova.jor.br"
+  ],
+  "healthy": [
+    "g1.globo.com",
+    "uol.com.br",
+    "saude.gov.br"
+  ],
+  "gastronomy": [
+    "g1.globo.com",
+    "uol.com.br",
+    "estadao.com.br"
+  ],
+  "politics": [
+    "g1.globo.com",
+    "folha.uol.com.br",
+    "estadao.com.br"
+  ]
+}

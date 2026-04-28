@@ -1,0 +1,27 @@
+{
+  "technology": [
+    "techcrunch.com",
+    "wired.com",
+    "theverge.com"
+  ],
+  "science": [
+    "scientificamerican.com",
+    "sciencenews.org",
+    "arxiv.org"
+  ],
+  "healthy": [
+    "healthline.com",
+    "medicalnewstoday.com",
+    "cdc.gov"
+  ],
+  "gastronomy": [
+    "bonappetit.com",
+    "foodnetwork.com",
+    "nytimes.com"
+  ],
+  "politics": [
+    "nytimes.com",
+    "washingtonpost.com",
+    "apnews.com"
+  ]
+}
